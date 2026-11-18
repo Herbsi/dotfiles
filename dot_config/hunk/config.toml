@@ -1,0 +1,10 @@
+[keybindings]
+# C-n / C-p move one line
+"hunk.review.stepDown" = ["down", "ctrl+n"]
+"hunk.review.stepUp" = ["up", "ctrl+p"]
+"hunk.review.pageDown" = ["pagedown", "space", "ctrl+v"]
+"hunk.review.pageUp" = ["pageup", "b", "alt+v"]
+"hunk.review.jumpToTop" = ["home", "ctrl+a"]
+"hunk.review.jumpToBottom" = ["end", "ctrl+e"]
+"hunk.review.nextNote" = "alt+n"
+"hunk.review.previousNote" = "alt+p"

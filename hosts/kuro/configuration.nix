@@ -41,6 +41,7 @@
     emacs-pgtk
     enchant
     gnupg
+    hunk
     hunspell
     inkscape
     imagemagick
