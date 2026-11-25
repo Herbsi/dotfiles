@@ -62,8 +62,6 @@
     viddy
     xdg-utils
     xdg-user-dirs
-    yazi
-    zoxide
   ];
 
   environment.localBinInPath = true;
