@@ -73,17 +73,6 @@ source /opt/local/share/fzf/shell/key-bindings.fish
 {{- end }}
 
 
-### atuin
-if command -v atuin > /dev/null;
-    set -gx ATUIN_NOBIND "true"
-    atuin init fish | source
-
-    # bind to ctrl-r in normal and insert mode, add any other bindings you want here too
-    bind \cr _atuin_search
-    bind -M insert \cr _atuin_search
-end
-
-
 {{- if eq .chezmoi.os "darwin" }}
 ### iTerm2 integration
 source $XDG_CONFIG_HOME/fish/iterm2_shell_integration.fish

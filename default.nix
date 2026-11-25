@@ -31,7 +31,6 @@
 
   environment.systemPackages = with pkgs; [
     age
-    atuin
     bat
     beancount
     beanquery

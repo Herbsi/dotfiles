@@ -5,7 +5,6 @@ $Env:SHELL = "pwsh"
 
 Import-Module PSCompletions
 
-atuin init powershell | Out-String | Invoke-Expression
 jj util completion power-shell | Out-String | Invoke-Expression
 
 $prompt = ""
