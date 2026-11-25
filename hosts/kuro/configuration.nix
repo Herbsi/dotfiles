@@ -120,7 +120,7 @@
 
   environment.variables = {
     BEANCOUNT_FILE = "/home/herwig/Ledger/19990206T030000==1--ledger.beancount";
-    EDITOR = "emacsclient -nw";
+    EDITOR = "emacsclient -c";
     HISTFILE = "$XDG_STATE_HOME/bash/history";
     NPM_CONFIG_USERCONFIG = "$XDG_CONFIG_HOME/npm/npmrc";
     SSH_AUTH_SOCK = "$HOME/.1password/agent.sock";
