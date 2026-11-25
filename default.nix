@@ -63,7 +63,6 @@
     xdg-utils
     xdg-user-dirs
     yazi
-    zellij
     zoxide
   ];
 
