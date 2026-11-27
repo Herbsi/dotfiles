@@ -35,20 +35,21 @@
   services.blueman.enable = true;
 
   environment.systemPackages = with pkgs; [
-    _1password-gui
     _1password-cli
+    _1password-gui
     discord
     emacs-pgtk
     enchant
     gnupg
     hunk
     hunspell
-    inkscape
     imagemagick
-    librewolf
-    lua-language-server
+    inkscape
     kdePackages.dolphin
     kdePackages.okular
+    librewolf
+    lua-language-server
+    meld
     pi-coding-agent
     restic
     spotify
