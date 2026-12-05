@@ -18,26 +18,6 @@
         "type": "github"
       }
     },
-    "panel": {
-      "inputs": {
-        "flake-utils": "flake-utils",
-        "nixpkgs": "nixpkgs_2"
-      },
-      "locked": {
-        "lastModified": 1790443212,
-        "narHash": "sha256-dwfOB1G0R/Dsld/UjSpyLmsGPyOGff8HNkNGVP2CGTw=",
-        "ref": "master",
-        "rev": "7b010466ed0965cef7e0063a7c10bf4a8a3333fd",
-        "revCount": 20,
-        "type": "git",
-        "url": "file:///srv/panel.git"
-      },
-      "original": {
-        "ref": "master",
-        "type": "git",
-        "url": "file:///srv/panel.git"
-      }
-    },
     "flake-utils": {
       "inputs": {
         "systems": "systems"
@@ -58,7 +38,7 @@
     },
     "home-manager": {
       "inputs": {
-        "nixpkgs": "nixpkgs_3"
+        "nixpkgs": "nixpkgs_2"
       },
       "locked": {
         "lastModified": 1793757180,
@@ -91,22 +71,6 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1790323409,
-        "narHash": "sha256-VVTPf+Hyd5ebpjBMHmrLMSBIeW6ls48Bqtosj7CNKLA=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "e94cb152ed51bd6e24eb4a41f1460252beb52cd2",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nixos",
-        "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs_3": {
-      "locked": {
         "lastModified": 1790299684,
         "narHash": "sha256-iK8TZqVFap2LJEfmSr4VcV5jZ1DWqEyJEh0QerRX6JE=",
         "rev": "7d5589bbf421c7b6f4185371abe3c465b1b557e9",
@@ -118,7 +82,7 @@
         "url": "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst"
       }
     },
-    "nixpkgs_4": {
+    "nixpkgs_3": {
       "locked": {
         "lastModified": 1793726008,
         "narHash": "sha256-jQp1wKvbwWdLBASTXkSi/VYmDJ5AbBi1WvcMt9HWJC8=",
@@ -134,12 +98,48 @@
         "type": "github"
       }
     },
+    "nixpkgs_4": {
+      "locked": {
+        "lastModified": 1790323409,
+        "narHash": "sha256-VVTPf+Hyd5ebpjBMHmrLMSBIeW6ls48Bqtosj7CNKLA=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "e94cb152ed51bd6e24eb4a41f1460252beb52cd2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "panel": {
+      "inputs": {
+        "flake-utils": "flake-utils",
+        "nixpkgs": "nixpkgs_4"
+      },
+      "locked": {
+        "lastModified": 1796489299,
+        "narHash": "sha256-UvBPTWzr5t1h1YRedvhJxKbPWgR7FKN7OG/5DNStjCE=",
+        "ref": "master",
+        "rev": "646f94971bd0daa3327b40fbdfc6be98d426ef33",
+        "revCount": 34,
+        "type": "git",
+        "url": "file:///srv/panel.git"
+      },
+      "original": {
+        "ref": "master",
+        "type": "git",
+        "url": "file:///srv/panel.git"
+      }
+    },
     "root": {
       "inputs": {
         "agenix": "agenix",
-        "panel": "panel",
         "home-manager": "home-manager",
-        "nixpkgs": "nixpkgs_4"
+        "nixpkgs": "nixpkgs_3",
+        "panel": "panel"
       }
     },
     "systems": {
