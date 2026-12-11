@@ -28,6 +28,10 @@ pager = ["hunk", "pager"]
 # Source: https://isaaccorbrey.com/notes/jujutsu-megamerges-for-fun-and-profit
 [revset-aliases]
 "closest_merge(to)" = "heads(::to & merges())"
+"other_workspaces()" = "working_copies() ~ @"
+"not_default()" = "@ ~ default@"
+"only_if(condition, revisions)" = "revisions & descendants(ancestors(condition))"
+"immutable_heads()" = "builtin_immutable_heads() | only_if(not_default(), other_workspaces())"
 
 [aliases]
 # `jj stack <revset>` to include specific revs
