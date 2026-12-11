@@ -49,7 +49,6 @@
     kdePackages.okular
     librewolf
     lua-language-server
-    meld
     pi-coding-agent
     restic
     spotify
